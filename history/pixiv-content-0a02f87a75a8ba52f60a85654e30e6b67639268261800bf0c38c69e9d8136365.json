@@ -1,0 +1,27 @@
+{
+  "pluginId": "pixiv-content",
+  "packages": [
+    {
+      "version": "1.0.0",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-v1.0.0/pixivdownload-plugin-pixiv-content-1.0.0.jar",
+      "expectedSizeBytes": 227052,
+      "sha256": "e0df35cb86594d23f6c9976952f2cc4c28e1d1e1952c15a3a54c0132f02f47ab",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "wx/Oqqv4iOcT/NHloiw16DNAdLSk6m7fCxxLtjAvu6UHPCv/+qXJv45H45OiBVWjy++8xAGs3o1Fdv7VRkdyCw=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-v1.0.0/pixivdownload-plugin-pixiv-content-1.0.0.jar.sig",
+      "requiredSdk": "2.0",
+      "requiredCoreApi": "2.0",
+      "dependencies": [],
+      "releasedTime": "2026-11-28T08:17:27Z",
+      "changeNotes": [
+        "支持作品与小说排行榜、逐页取图、小说插图、动图以及当前账号的收藏、关注和珍藏集"
+      ],
+      "channel": "stable",
+      "deprecated": false
+    }
+  ]
+}
