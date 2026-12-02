@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedTime": "2026-12-01T08:56:27Z",
+  "generatedTime": "2026-12-02T06:05:06Z",
   "entries": [
     {
       "pluginId": "download-workbench",
@@ -305,9 +305,9 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 7,
-        "previousDownloadCount": 85,
-        "totalDownloadCount": 92,
+        "downloadCount": 8,
+        "previousDownloadCount": 86,
+        "totalDownloadCount": 94,
         "latestVersion": "1.1.0",
         "updatedTime": "2026-11-28T08:17:15Z",
         "iconToken": "palette",
@@ -1312,11 +1312,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 7,
-        "previousDownloadCount": 16,
+        "downloadCount": 0,
+        "previousDownloadCount": 23,
         "totalDownloadCount": 23,
-        "latestVersion": "1.0.2",
-        "updatedTime": "2026-11-28T08:18:22Z",
+        "latestVersion": "1.1.0",
+        "updatedTime": "2026-12-02T06:04:34Z",
         "iconToken": "sparkles",
         "colorToken": "teal",
         "recommended": true,
@@ -1327,23 +1327,25 @@
       },
       "packages": [
         {
-          "version": "1.0.2",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.2/pixivdownload-plugin-ai-1.0.2.jar",
-          "expectedSizeBytes": 87761,
-          "sha256": "91f19f49dd53b48cb67fbb19478047a5e1abcfc520c2090f4507211520df499f",
+          "version": "1.1.0",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.1.0/pixivdownload-plugin-ai-1.1.0.jar",
+          "expectedSizeBytes": 144931,
+          "sha256": "5f221b5aa9020e82e60a397af30e2ca450c0f8ff49e41a631c4a92140613cef7",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "HZQan/ihwbUNDubvIAN8euX8oaCuvcorzCmc+ljYwIW0FavSsLU7qlGSNaTkqm7czHPS56jLmxP/v48ytOM4DQ=="
+            "value": "dJuc+CzJoUPhhmBkC1seixrKX8BxRvLIubSE60ibotZMTDt+vg/XMhqDwy0sL4hdeKpUVXvYoi8X0SFx2flmCg=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.2/pixivdownload-plugin-ai-1.0.2.jar.sig",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.1.0/pixivdownload-plugin-ai-1.1.0.jar.sig",
           "requiredSdk": "2.0",
           "requiredCoreApi": "2.0",
-          "dependencies": [],
-          "releasedTime": "2026-11-28T08:18:22Z",
+          "dependencies": [
+            "multimodal-inference-contract@>=1.0.0"
+          ],
+          "releasedTime": "2026-12-02T06:04:34Z",
           "changeNotes": [
-            "翻译界面与任务迁入独立翻译插件"
+            "所选模型支持图片时，可供其它插件识别图片"
           ],
           "channel": "stable",
           "deprecated": false
@@ -1372,11 +1374,76 @@
         }
       ],
       "history": {
-        "path": "history/ai-942a1a2c9b5d402999e39aabd5f9a87e191400dc17b36a687c87e77eb0516bb6.json",
-        "sha256": "942a1a2c9b5d402999e39aabd5f9a87e191400dc17b36a687c87e77eb0516bb6",
-        "sizeBytes": 978,
-        "versions": 1
+        "path": "history/ai-d37d44872ecb255e51df60de5034a2fd5e409e7abaf1a4927d0752034597865d.json",
+        "sha256": "d37d44872ecb255e51df60de5034a2fd5e409e7abaf1a4927d0752034597865d",
+        "sizeBytes": 1940,
+        "versions": 2
       }
+    },
+    {
+      "pluginId": "multimodal-inference-contract",
+      "displayNamespace": "multimodal-inference-contract",
+      "displayNameKey": "plugin.name",
+      "descriptionKey": "plugin.summary",
+      "market": {
+        "displayName": {
+          "zh": "多模态推理契约",
+          "en": "Multimodal inference contract"
+        },
+        "summary": {
+          "zh": "为提供和使用多模态模型的插件定义共享接口。",
+          "en": "Shared interface between plugins that provide and use multimodal models."
+        },
+        "description": {
+          "zh": "提供多模态模型与使用方插件之间的共享契约类型，由依赖它的插件自动安装。",
+          "en": "Provides shared contract types between plugins that offer and use multimodal models, installed as a dependency of the plugins that use it."
+        },
+        "author": "Sywyar",
+        "sourceType": "official",
+        "category": "dependency",
+        "tags": [
+          "contract",
+          "ai"
+        ],
+        "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
+        "license": "AGPL-3.0-only",
+        "downloadCount": 0,
+        "previousDownloadCount": 0,
+        "totalDownloadCount": 0,
+        "latestVersion": "1.0.0",
+        "updatedTime": "2026-12-02T06:04:40Z",
+        "iconToken": "sparkles",
+        "colorToken": "teal",
+        "recommended": true,
+        "officialRequired": false,
+        "defaultInstalled": true,
+        "defaultLocale": "zh-CN",
+        "screenshots": []
+      },
+      "packages": [
+        {
+          "version": "1.0.0",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-v1.0.0/pixivdownload-plugin-multimodal-inference-contract-1.0.0.jar",
+          "expectedSizeBytes": 20967,
+          "sha256": "fcbda425d19fe8224ffb10fe6667d26c5675df8aa4717222eb19b6181e151911",
+          "signature": {
+            "formatVersion": 1,
+            "algorithm": "Ed25519",
+            "keyId": "pixivdownloader-official-root-2026-07",
+            "value": "xZA7qblhC0/1YFNFnrOo2q8uMHc6CYUGRkJ8cE6zWustBqUxHtreoMXpOvCNiZ5fVCwb5cMTBQkKD7f0veT1BA=="
+          },
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-v1.0.0/pixivdownload-plugin-multimodal-inference-contract-1.0.0.jar.sig",
+          "requiredSdk": "2.0",
+          "requiredCoreApi": "2.0",
+          "dependencies": [],
+          "releasedTime": "2026-12-02T06:04:40Z",
+          "changeNotes": [
+            "新增多模态推理契约"
+          ],
+          "channel": "stable",
+          "deprecated": false
+        }
+      ]
     },
     {
       "pluginId": "translation",
@@ -1739,9 +1806,9 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/pixiv-batch-downloader-import",
         "license": "AGPL-3.0-only",
-        "downloadCount": 8,
+        "downloadCount": 9,
         "previousDownloadCount": 24,
-        "totalDownloadCount": 32,
+        "totalDownloadCount": 33,
         "latestVersion": "1.1.0",
         "updatedTime": "2026-11-28T08:18:58Z",
         "iconToken": "download",

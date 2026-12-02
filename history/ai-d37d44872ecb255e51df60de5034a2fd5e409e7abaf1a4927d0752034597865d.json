@@ -1,0 +1,49 @@
+{
+  "pluginId": "ai",
+  "packages": [
+    {
+      "version": "1.0.2",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.2/pixivdownload-plugin-ai-1.0.2.jar",
+      "expectedSizeBytes": 87761,
+      "sha256": "91f19f49dd53b48cb67fbb19478047a5e1abcfc520c2090f4507211520df499f",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "HZQan/ihwbUNDubvIAN8euX8oaCuvcorzCmc+ljYwIW0FavSsLU7qlGSNaTkqm7czHPS56jLmxP/v48ytOM4DQ=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.2/pixivdownload-plugin-ai-1.0.2.jar.sig",
+      "requiredSdk": "2.0",
+      "requiredCoreApi": "2.0",
+      "dependencies": [],
+      "releasedTime": "2026-11-28T08:18:22Z",
+      "changeNotes": [
+        "翻译界面与任务迁入独立翻译插件"
+      ],
+      "channel": "stable",
+      "deprecated": false
+    },
+    {
+      "version": "1.0.0",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.0/pixivdownload-plugin-ai-1.0.0.jar",
+      "expectedSizeBytes": 104450,
+      "sha256": "230689f48f0550c15bcc9d53463c002d4ee7ad8d682297a2e92cb89858073e60",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "1gDi1ku0xj17X3iNznMlnYSqOALEud7X1ucdI45hWXLeJ1tKWZlyZHHhuYI4ooQCg2716W8BsDg4wa2we5tVCA=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-v1.0.0/pixivdownload-plugin-ai-1.0.0.jar.sig",
+      "requiredSdk": "1.0",
+      "requiredCoreApi": "1.0",
+      "dependencies": [],
+      "releasedTime": "2026-07-01T16:16:10Z",
+      "changeNotes": [
+        "首个外置版本"
+      ],
+      "channel": "stable",
+      "deprecated": false
+    }
+  ]
+}
