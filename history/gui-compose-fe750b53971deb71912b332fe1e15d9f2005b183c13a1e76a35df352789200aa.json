@@ -1,0 +1,85 @@
+{
+  "pluginId": "gui-compose",
+  "packages": [
+    {
+      "version": "1.1.1",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.1.1/pixivdownload-plugin-gui-compose-1.1.1.jar",
+      "expectedSizeBytes": 79532489,
+      "sha256": "2533647436dd35c511309a41abbd8b71ca107a2a29af1dd6d5eca7be17194654",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "vT+SQ7tikZh9rOFrE2ZZkrAeDaIUIHWgxTT2fFJ5Ivpb8VMGB5roVt2UxNPOpS6RT+Y9jtx9qBxUEHTpEEFKCw=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.1.1/pixivdownload-plugin-gui-compose-1.1.1.jar.sig",
+      "requiredSdk": "2.0",
+      "requiredCoreApi": "2.0",
+      "dependencies": [],
+      "releasedTime": "2026-11-28T08:17:07Z",
+      "changeNotes": [
+        "新增 Compose Multiplatform 桌面 UI 提供者"
+      ],
+      "channel": "stable",
+      "deprecated": false,
+      "installerArtifacts": {
+        "windows-x64": {
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.1.1/pixivdownload-plugin-gui-compose-1.1.1-windows-x64.jar",
+          "expectedSizeBytes": 27508894,
+          "sha256": "58b02ed3f49919a277d89e0d1c40e45e6c835d9cfc9e7a0d35d4329f44b787d7",
+          "signature": {
+            "formatVersion": 1,
+            "algorithm": "Ed25519",
+            "keyId": "pixivdownloader-official-root-2026-07",
+            "value": "N7zLoR7V0ISa1mQFDwUjFDA0FcfBI21HdwBIqF1Lh16lGJOUS643p9ItSFeEnOYt7TIf/1HSaVzOtuTdXx4ECg=="
+          },
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.1.1/pixivdownload-plugin-gui-compose-1.1.1-windows-x64.jar.sig"
+        }
+      }
+    },
+    {
+      "version": "1.0.2",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.0.2/pixivdownload-plugin-gui-compose-1.0.2.jar",
+      "expectedSizeBytes": 93843878,
+      "sha256": "3647c51b3c0ab3a2599edbe3de4d4aa83dc8caffd9361ddbe612ef6bbfd991d1",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "dBust8u/Da/miXtrDSjY5FC44kzm8EXhgJHpHh+PARDInVozYAoQvCzh7tftvdNEf+pWdaDYQ/h2fryE4aqrCw=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.0.2/pixivdownload-plugin-gui-compose-1.0.2.jar.sig",
+      "requiredSdk": "1.3",
+      "requiredCoreApi": "1.3",
+      "dependencies": [],
+      "releasedTime": "2026-10-16T13:30:02Z",
+      "changeNotes": [
+        "新增 Compose Multiplatform 桌面 UI 提供者"
+      ],
+      "channel": "stable",
+      "deprecated": false
+    },
+    {
+      "version": "1.0.1",
+      "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.0.1/pixivdownload-plugin-gui-compose-1.0.1.jar",
+      "expectedSizeBytes": 93845518,
+      "sha256": "2bb90cc127aeeaf1108430d170aff6a3e5bc49c294e77f9c5c32f4396bfa7957",
+      "signature": {
+        "formatVersion": 1,
+        "algorithm": "Ed25519",
+        "keyId": "pixivdownloader-official-root-2026-07",
+        "value": "n279tFAu3Kyn5xyvWeKQUukD0pUsUFuHk9bjBt6aW0p5C4Q35utmH54aVlwGnjUIr4nUp9JczFxC+AvvhMTPBQ=="
+      },
+      "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-v1.0.1/pixivdownload-plugin-gui-compose-1.0.1.jar.sig",
+      "requiredSdk": "1.2",
+      "requiredCoreApi": "1.2",
+      "dependencies": [],
+      "releasedTime": "2026-10-10T11:05:30Z",
+      "changeNotes": [
+        "新增 Compose Multiplatform 桌面 UI 提供者"
+      ],
+      "channel": "stable",
+      "deprecated": false
+    }
+  ]
+}
