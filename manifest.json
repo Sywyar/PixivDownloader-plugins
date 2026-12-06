@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedTime": "2026-12-05T01:31:47Z",
+  "generatedTime": "2026-12-06T00:43:42Z",
   "entries": [
     {
       "pluginId": "download-workbench",
@@ -306,8 +306,8 @@
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
         "downloadCount": 5,
-        "previousDownloadCount": 103,
-        "totalDownloadCount": 108,
+        "previousDownloadCount": 106,
+        "totalDownloadCount": 111,
         "latestVersion": "1.1.1",
         "updatedTime": "2026-12-04T08:34:59Z",
         "iconToken": "palette",
