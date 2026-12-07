@@ -1,1 +1,1 @@
-{"formatVersion":1,"algorithm":"Ed25519","keyId":"pixivdownloader-official-root-2026-07","value":"Vdanxhmoh4gFEmCVYEng3U5+F8n9tk2avBFKMWu7jHp8u19gRY+QNeQQ9Dk+l1Yn0nl0FU+JxblWYZWlZzR1CQ=="}
+{"formatVersion":1,"algorithm":"Ed25519","keyId":"pixivdownloader-official-root-2026-07","value":"8gFxM1b5MpT8bLx6vvF7vXE0smxwBTrGsvmNmQQacqca8R1lmpyufQD4cFQKlNx2uiW46HS5qJ3euM6KF6Y/Bg=="}
