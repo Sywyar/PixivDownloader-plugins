@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedTime": "2026-12-07T00:49:10Z",
+  "generatedTime": "2026-12-08T06:28:04Z",
   "entries": [
     {
       "pluginId": "download-workbench",
@@ -32,11 +32,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.3-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "2.0.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "download",
         "colorToken": "pixiv",
         "recommended": true,
@@ -47,23 +47,21 @@
       },
       "packages": [
         {
-          "version": "1.1.3-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/download-workbench-nightly/pixivdownload-plugin-download-workbench-1.1.3-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 2001617,
-          "sha256": "1a1ad18ab1039fb726419c5de959f228e2345e9aab0b729a3d629d46f14a640a",
+          "version": "2.0.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/download-workbench-nightly/pixivdownload-plugin-download-workbench-2.0.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 1591728,
+          "sha256": "1837a5b6285dc4be4cafebfafddfa23a0a061045d8d560d89fb6fb399445b646",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "PQgo+SVzstP6pFLqyiEMzCrNCpl0B9sS7Kyugu5zCYwi4hd26qGtQggH7IVJmkEo+M6XyVsrPmaA84+VlKLIBQ=="
+            "value": "wQUuFHHKN9LPm0NPvZ48VBXznddAN1yofeIjCXVHcZ6ErfaDfFBMVIdjz4opHuEw/xiaoVG7y/KHC3KjPOEyAA=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/download-workbench-nightly/pixivdownload-plugin-download-workbench-1.1.3-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
-          "dependencies": [
-            "posthog?@1.0"
-          ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/download-workbench-nightly/pixivdownload-plugin-download-workbench-2.0.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
+          "dependencies": [],
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "下载工作台支持按需停用"
           ],
@@ -100,11 +98,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/en/configuration?id=main-database-and-existing-data",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "database",
         "colorToken": "blue",
         "recommended": true,
@@ -115,21 +113,21 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-sqlite-nightly/pixivdownload-plugin-database-sqlite-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 14300587,
-          "sha256": "205a39a1290ce4de8fb560b71cce2d82f7e4400dd987b408b854fdd9972741f7",
+          "version": "1.0.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-sqlite-nightly/pixivdownload-plugin-database-sqlite-1.0.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 14300588,
+          "sha256": "ed19e6436cd598b2832b9c2dfca61fee01e00bbbf805c0462e795cbf4f91971a",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "IBNZW0boh11m8jHdYKJ4/GE7YoP+eSMDMjAlWYmngn65pPdbDXvwMch+we0YCJo1CSsM+DbnAVGbXXZoEzuBAA=="
+            "value": "NzJ468nYZA356Z5sr0i1e9V1Nz+Ztbp7kaEUwtdgcY/CSdxtzDFFY8p1gyk9CVy2/8mItG+Gnz44FQfG29EaDQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-sqlite-nightly/pixivdownload-plugin-database-sqlite-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-sqlite-nightly/pixivdownload-plugin-database-sqlite-1.0.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "以外置数据库插件提供 SQLite 连接"
           ],
@@ -167,11 +165,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.3-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.3-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "palette",
         "colorToken": "violet",
         "recommended": false,
@@ -182,21 +180,21 @@
       },
       "packages": [
         {
-          "version": "1.1.3-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 79547087,
-          "sha256": "8c191f94809cae8f18622f3a48449116eb821f2c7aabd5acc90d04d8267a37e1",
+          "version": "1.1.3-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 79547088,
+          "sha256": "170173c4ab55b25391609a845618a82dd005fe56ee139c8207ba73b32d08e2df",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "lOCooYtmlO8aEyb83uq3Vm88yuJyb4bMDM4h52L04zbE+C3W/kdcIxR3Md6tNVDlE1cUY33nQuCqc2tQVavQCQ=="
+            "value": "/KS1ls1fihIDpl4Iv/3OE7O5Og30QA2L+7ZCoCxaHPe8sq28l35kesX0eW6Muy/frvQ8tWfJqWH1czLAc0AqBg=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增 Compose Multiplatform 桌面 UI 提供者"
           ],
@@ -204,16 +202,16 @@
           "deprecated": false,
           "installerArtifacts": {
             "windows-x64": {
-              "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261205.222.1-windows-x64.jar",
-              "expectedSizeBytes": 27523428,
-              "sha256": "43f8d0293e819f9abb22945ca5b28729845ef19f0c88e0ff195082f6c6ce50ff",
+              "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261208.225.1-windows-x64.jar",
+              "expectedSizeBytes": 27523429,
+              "sha256": "b94fddbf6b9ee3651b02c3065608eeabdbb62471dba6f3275fb6368469858c66",
               "signature": {
                 "formatVersion": 1,
                 "algorithm": "Ed25519",
                 "keyId": "pixivdownloader-official-root-2026-07",
-                "value": "MNJz2WL4jw2mQkfaaZjHJXyc7EFNB+jrJ4h+1j+80UivHxaInu1HGv9/NcKavVGenpvzKSI/7d5XYBuxVZJ5CA=="
+                "value": "G0q+YabbqoFd7VVOb/cPE/kKE057r3S+2eS7OTGLj6H28AU54kCdxD0im1EUMjOuIbUfDJC/Ue2Mz7uCP2npDg=="
               },
-              "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261205.222.1-windows-x64.jar.sig"
+              "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-compose-nightly/pixivdownload-plugin-gui-compose-1.1.3-nightly.20261208.225.1-windows-x64.jar.sig"
             }
           }
         }
@@ -247,11 +245,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.2-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.2-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "palette",
         "colorToken": "blue",
         "recommended": true,
@@ -262,21 +260,21 @@
       },
       "packages": [
         {
-          "version": "1.1.2-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-swing-nightly/pixivdownload-plugin-gui-swing-1.1.2-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 5605843,
-          "sha256": "9dc297dcc521f237cb7c3ec1a1b3eb6d7f0550eb95bd50f1dd92de46637a2d5e",
+          "version": "1.1.2-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-swing-nightly/pixivdownload-plugin-gui-swing-1.1.2-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 5605694,
+          "sha256": "7abb896cfd2ec195732b5f41d887531eaf10624343e972f9a98d796e776d5298",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "3OwR2F7DavUwko0yBEful6td2tKCUZJ7YJ1atYMSB2LCuexAZGkgoonVI6PESX7RBnHk3T6HgSpvzzH6ynAhBA=="
+            "value": "G22ftmywz6OQG4NKTvqwfOF7iJfRgBBTF5E7lH+2T0HLBfMnJ05JgNQiM1TwS9qHyEc9Nzj6yB9qRyWvHF85CQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-swing-nightly/pixivdownload-plugin-gui-swing-1.1.2-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gui-swing-nightly/pixivdownload-plugin-gui-swing-1.1.2-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -314,11 +312,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.1-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "screwdriver-wrench",
         "colorToken": "purple",
         "recommended": true,
@@ -329,21 +327,21 @@
       },
       "packages": [
         {
-          "version": "1.1.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-tools-nightly/pixivdownload-plugin-gallery-tools-1.1.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 95912,
-          "sha256": "1f2013dcd685b4afc41cbe550e944a96e99272ea89eba715f083c6ddd012057c",
+          "version": "1.1.1-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-tools-nightly/pixivdownload-plugin-gallery-tools-1.1.1-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 95722,
+          "sha256": "80c489b319e58b07d112e2c0cb59c968fec366ec0971be4aeee1a6e1cc277fd2",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "PS6ysxKKWidvLtAxdsWhcCasYDfv8MtWENeKDrQ9pPA1tHHkfRnDfgnnTQ4iDZLP9sS1mmPlCCTYNNrctQjHAA=="
+            "value": "wkTJsqT1NTz506XneAJVjlkci12u4xSV3jKmtiIzTdQ42m/2rgYEYZAibBQxMsWODsc6ZQPb5ZVKejJgKcLJDw=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-tools-nightly/pixivdownload-plugin-gallery-tools-1.1.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-tools-nightly/pixivdownload-plugin-gallery-tools-1.1.1-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -383,11 +381,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 6,
+        "downloadCount": 0,
+        "previousDownloadCount": 8,
         "totalDownloadCount": 8,
-        "latestVersion": "1.0.1-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.1-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "gallery",
         "colorToken": "blue",
         "recommended": true,
@@ -398,21 +396,21 @@
       },
       "packages": [
         {
-          "version": "1.0.1-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-nightly/pixivdownload-plugin-pixiv-content-1.0.1-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 254615,
-          "sha256": "f4e09874c862c797baeb6b187928842a5fcee1612ef1baaac2d6171cbe245b33",
+          "version": "1.0.1-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-nightly/pixivdownload-plugin-pixiv-content-1.0.1-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 254617,
+          "sha256": "be036fbd27cdc8e8f85ea4f9fd9f01c0d94195810b68bf392fe18c8a041c9faf",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "udzq0GvAdMBL8cZGacTj+c2th5sovSRh66MwhQZJ6dSdjvgMx/OjD6y229hCyIrDRdvHTkwhY11gv/RN6db3Aw=="
+            "value": "D/tStC5xR7dk53CnoMRWMWeNjpfM9UuBIqlp6JC1UhxZVEnGSFNcRgCxJdSYzusRKTCKhEdjurksu7l6RNVqAQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-nightly/pixivdownload-plugin-pixiv-content-1.0.1-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-content-nightly/pixivdownload-plugin-pixiv-content-1.0.1-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "支持作品与小说排行榜、逐页取图、小说插图、动图以及当前账号的收藏、关注和珍藏集"
           ],
@@ -450,11 +448,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.1-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.2-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "puzzle",
         "colorToken": "purple",
         "recommended": true,
@@ -465,21 +463,21 @@
       },
       "packages": [
         {
-          "version": "1.0.1-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/posthog-nightly/pixivdownload-plugin-posthog-1.0.1-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 166229,
-          "sha256": "1fbc5816fb37b00f3c5a0d482e2fa67516505b1ea667d72926a12d97f70123ff",
+          "version": "1.0.2-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/posthog-nightly/pixivdownload-plugin-posthog-1.0.2-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 166206,
+          "sha256": "911531c4491d91e22d8a124b2ff085d980b5c58806713b959c780d4253e5b5d9",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "EiZJrUOUc5eSyaB7ACEmLNMV5IafrVeD0MPQWD2nZT5ZPjMPmaQtULHoJHX5A9cx0nBCkMal465yN2pofA6CAg=="
+            "value": "V+q53M+8Cv5qTwNad5kYqkZzeufVqpOR9050jnevGe9nQBMVwiGfI60oz8GmlBibcBZBw5c38qtV3FtLNapEDw=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/posthog-nightly/pixivdownload-plugin-posthog-1.0.1-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/posthog-nightly/pixivdownload-plugin-posthog-1.0.2-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -517,11 +515,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.2-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.3-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "gallery",
         "colorToken": "green",
         "recommended": true,
@@ -532,21 +530,21 @@
       },
       "packages": [
         {
-          "version": "1.0.2-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-nightly/pixivdownload-plugin-gallery-1.0.2-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 272569,
-          "sha256": "0dfb5b33f1fa35b143ed2a94df6efd54127af1b8344007f1329ab82974e70ec3",
+          "version": "1.0.3-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-nightly/pixivdownload-plugin-gallery-1.0.3-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 272330,
+          "sha256": "24ffe1e5241c6f360b170a98f706db3c9de74ad63506447bb686424788ece8ab",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "SJR8h5j/xtLXjHAbnrYQu3E01etukax1aGg4S0B9/Pjt5EQm4apMXOM2JWRSYAHntcZZSkgKIc8uxYhzA7KPAw=="
+            "value": "J28U6L4AQDlvz6gRjBMURDQX+ydSSC3wIAEXB5NKEthmzwhFFjl3oAXhVx7mwOeffVcsn+srXksmemnhTJGQBw=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-nightly/pixivdownload-plugin-gallery-1.0.2-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/gallery-nightly/pixivdownload-plugin-gallery-1.0.3-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -584,11 +582,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.2-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.2.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "book",
         "colorToken": "amber",
         "recommended": true,
@@ -599,23 +597,23 @@
       },
       "packages": [
         {
-          "version": "1.1.2-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-nightly/pixivdownload-plugin-novel-1.1.2-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 946832,
-          "sha256": "507e996499f8cc152a3aa703cda918ec73c519e8eb664e1340675e5358923ace",
+          "version": "1.2.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-nightly/pixivdownload-plugin-novel-1.2.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 935618,
+          "sha256": "ec336584024c7140be59327940f17b59ce293144ca0e1da8ad234a5d1ff2258b",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "jt9IGUrr6IZzzosQW7vNgF+wsMaNvktqnD06i/12ngzoWmxFgkJBckAWYZwBQp+Ix9CEd0EUW6gF/9OE2wWWDA=="
+            "value": "IAHjIwav7EGh2GFv3NSom8uqkESTt6Dqh9S9ITn8snBiw+ShQOV8eyslDRPW95LrTwjDp4I9WISqEyrZiW1ODQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-nightly/pixivdownload-plugin-novel-1.1.2-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-nightly/pixivdownload-plugin-novel-1.2.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [
-            "novel-translation-contract@>=1.0.0"
+            "novel-translation-contract@>=1.1.0"
           ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "合并小说下载核心与小说展示层为官方可选插件"
           ],
@@ -653,11 +651,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "bell",
         "colorToken": "teal",
         "recommended": true,
@@ -668,93 +666,23 @@
       },
       "packages": [
         {
-          "version": "1.1.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/notification-nightly/pixivdownload-plugin-notification-1.1.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 126196,
-          "sha256": "f9b1caf2bbe6b7cb6405c65dac2194ac782757ce5872b005f7b0e4de031e6b3c",
+          "version": "1.1.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/notification-nightly/pixivdownload-plugin-notification-1.1.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 126197,
+          "sha256": "c8cae50769d2b69e2d8c55e115ddefc82d41855b9278daaaab62cde4e602bd98",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "YWKwuFe0BiRQJbMvAg6tkCxf5f19sHR8B0mKNLdKJcD0PVixwwV7KJuDUJPNO4ScZxnQ/WOLBqhCywy7KY4BDA=="
+            "value": "zNzY+JSYPh/qVEoTWpiuXMpfyGjC7b9xWcZUH/GFswzhdoJBgb6BT79IUpT00BxuDbcBkU+WUzydnQeJAbZODQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/notification-nightly/pixivdownload-plugin-notification-1.1.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/notification-nightly/pixivdownload-plugin-notification-1.1.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增管理员站内信入口、分类消息与详情页"
-          ],
-          "channel": "nightly",
-          "deprecated": false
-        }
-      ]
-    },
-    {
-      "pluginId": "multi-mode-decision-survey",
-      "displayNamespace": "multi-mode-decision-survey",
-      "displayNameKey": "plugin.name",
-      "descriptionKey": "plugin.summary",
-      "market": {
-        "displayName": {
-          "zh": "多人模式去留调查",
-          "en": "Multi-user Mode Decision Survey"
-        },
-        "summary": {
-          "zh": "通过管理员站内信收集是否保留多人模式的意见。",
-          "en": "Collects feedback on whether multi-user mode should be retained through the administrator inbox."
-        },
-        "description": {
-          "zh": "通过管理员站内信收集多人模式保留意愿；调查参数与问卷语义由本插件自持。",
-          "en": "Collects feedback on retaining multi-user mode through the administrator inbox; this plugin owns the survey parameters and semantics."
-        },
-        "author": "Sywyar",
-        "sourceType": "official",
-        "category": "utility",
-        "tags": [
-          "survey",
-          "multi-mode",
-          "inbox",
-          "posthog"
-        ],
-        "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
-        "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
-        "totalDownloadCount": 32,
-        "latestVersion": "1.0.1-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
-        "iconToken": "users",
-        "colorToken": "amber",
-        "recommended": true,
-        "officialRequired": false,
-        "defaultInstalled": true,
-        "defaultLocale": "zh-CN",
-        "screenshots": []
-      },
-      "packages": [
-        {
-          "version": "1.0.1-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multi-mode-decision-survey-nightly/pixivdownload-plugin-multi-mode-decision-survey-1.0.1-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 30731,
-          "sha256": "663996020a60a4ebe1823cc0a8c911e7c695d10ddef4f4285988e692da9534a4",
-          "signature": {
-            "formatVersion": 1,
-            "algorithm": "Ed25519",
-            "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "Y27S0QkU8mfQdLR6t1J3ERWcuL234Yx+3qAm7dweju4b2dSyyx4dF0BKYgnGQrQFqyNyBG3UhGSLNuPvQuuCCg=="
-          },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multi-mode-decision-survey-nightly/pixivdownload-plugin-multi-mode-decision-survey-1.0.1-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
-          "dependencies": [
-            "posthog@1.0",
-            "notification@1.0"
-          ],
-          "releasedTime": "2026-12-05T01:25:31Z",
-          "changeNotes": [
-            "新增多人模式去留调查站内信"
           ],
           "channel": "nightly",
           "deprecated": false
@@ -789,11 +717,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.2-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.2-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "bell",
         "colorToken": "blue",
         "recommended": true,
@@ -804,23 +732,23 @@
       },
       "packages": [
         {
-          "version": "1.0.2-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/push-nightly/pixivdownload-plugin-push-1.0.2-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 185030,
-          "sha256": "7f5193a2c5a260e7e53c6fb6660a68a1168de0a3481aa061e9ba009ccc7c22e6",
+          "version": "1.0.2-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/push-nightly/pixivdownload-plugin-push-1.0.2-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 185031,
+          "sha256": "5d22f8af3a6ad145980eb7b6e5ea1507d0a71bddc84dc6e5e97bd73366b59d82",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "JbgAEBOzNY92HYfuS7qml608RSQ3ZO3cvTS5PM50YEq0gViEOUG0QmtObllrSFy8InEqn+1ZdQwGII1Xy3QrBw=="
+            "value": "q07IjmNWKnM79cV6uh8OcO+02IP4vIFVTkoJS+JjvOuTHOJR9N2A2vD73PVZdcS9Ykzcrq5+tUznxPrfcyeADQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/push-nightly/pixivdownload-plugin-push-1.0.2-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/push-nightly/pixivdownload-plugin-push-1.0.2-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [
             "notification@1.0"
           ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -857,11 +785,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.1-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.1-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "mail",
         "colorToken": "green",
         "recommended": true,
@@ -872,23 +800,23 @@
       },
       "packages": [
         {
-          "version": "1.0.1-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/mail-nightly/pixivdownload-plugin-mail-1.0.1-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 1082479,
-          "sha256": "f35c3cef7c0bee56df66d6944aefa2a0d3b5e255aaa5dddfb7dcd3bc37ad3323",
+          "version": "1.0.1-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/mail-nightly/pixivdownload-plugin-mail-1.0.1-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 1082480,
+          "sha256": "804d9494a93cf840928a1936055dfa998c3d8a86543c3ededad8948ea093c962",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "AOeiVnKtrR6OFNl2h/TpqWmyZf/urexfPL5QrFSg8DUvEjKsteZU1kb3GBByQrLBmjz6laGpZfCvDtS7VduXBA=="
+            "value": "57wd0zc0cYioPG5uWpyNFjxa1D+LAfHvgTiKNAQfNTiNr8DMYA36AJWwRUqAiE4mMgaUuMKQxpcDbhOamu+oCg=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/mail-nightly/pixivdownload-plugin-mail-1.0.1-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/mail-nightly/pixivdownload-plugin-mail-1.0.1-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [
             "notification@1.0"
           ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -925,11 +853,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.2-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.3-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "audio-lines",
         "colorToken": "amber",
         "recommended": true,
@@ -940,21 +868,21 @@
       },
       "packages": [
         {
-          "version": "1.0.2-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/tts-nightly/pixivdownload-plugin-tts-1.0.2-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 292911,
-          "sha256": "850d88299f6445622fa08b65a12bdc61b19372fcdbc8458f14d7ee0c02d9a4b7",
+          "version": "1.0.3-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/tts-nightly/pixivdownload-plugin-tts-1.0.3-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 292844,
+          "sha256": "79ec0c0806ae498b8fc30ae5aaf34a9f3e96774b51274ddd3c59448544a0d393",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "EdYwAXW5XlDk3HDF9u0JUeMQusfYkqnnD7CP0luqYrhIlFYsNTwFArJI7o4l8Bn8Njvxk02WRq9UIZXfIxhtBA=="
+            "value": "nvvTYEV8UOfLrCLqAq5zm+pV+PjPPU4W3RPFhk6ExU62lrqglFEqptnGU+Jmx1hh2oQs0Sl9WF9lpeHR0U36AQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/tts-nightly/pixivdownload-plugin-tts-1.0.2-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/tts-nightly/pixivdownload-plugin-tts-1.0.3-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "首个外置版本"
           ],
@@ -991,11 +919,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.2.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.2.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "sparkles",
         "colorToken": "teal",
         "recommended": true,
@@ -1006,23 +934,23 @@
       },
       "packages": [
         {
-          "version": "1.2.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-nightly/pixivdownload-plugin-ai-1.2.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 143472,
-          "sha256": "fc2345925160a9a3cee81f5306a985b763f5ece7f5d7b73fc31628118543347f",
+          "version": "1.2.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-nightly/pixivdownload-plugin-ai-1.2.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 143342,
+          "sha256": "45b2387dd08de6af319229e46ca7bfc502e34f07a00df27c22c7a9f7161a5f28",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "dclDCFeEkgdOHBWVFXPLh0/QafA2tNIuD8sTR33DzptJEH86vXldMw7Eh9DE8nUsBCuCoX4aadeUzPNrKAPaBg=="
+            "value": "1wpTgH+ZnmzuazsINtUy8VUbKZqnDk0DCUFurbqU3TZHyW9bfXXQ1K1Z1fsgUA28aes6YkiDdB5gpmRf2HYuCA=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-nightly/pixivdownload-plugin-ai-1.2.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/ai-nightly/pixivdownload-plugin-ai-1.2.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [
             "multimodal-inference-contract@>=1.0.0"
           ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "所选模型支持图片时，可供其它插件识别图片"
           ],
@@ -1058,11 +986,11 @@
         ],
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 3,
+        "downloadCount": 0,
+        "previousDownloadCount": 5,
         "totalDownloadCount": 5,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "sparkles",
         "colorToken": "teal",
         "recommended": true,
@@ -1073,21 +1001,21 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-nightly/pixivdownload-plugin-multimodal-inference-contract-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 21201,
-          "sha256": "5ab12d2a46d808043751f77d576282298351b23b100b7550fa12f310f1bf0f33",
+          "version": "1.0.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-nightly/pixivdownload-plugin-multimodal-inference-contract-1.0.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 21204,
+          "sha256": "8358f4c8efaf748b6ce75c3ca1e57c17b1e0168b0d818c4f915f6f4b316f8b97",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "s2l+O6JgkEVLpFXo1o+FAyWhDWxC25GnLlfevqIHFIVTQAnL/+e6Fz8OPVVOCDJwkieM9OPnpKwxYoOz0gvSDA=="
+            "value": "pNUmUgX+U/BmOPAvY5wa2WZu3n2Sm+MrUsOLxxyV4uPS3wMnzJ4WGmAQuvmxEvsg6LgpYlTXZug35kVwYboeBw=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-nightly/pixivdownload-plugin-multimodal-inference-contract-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/multimodal-inference-contract-nightly/pixivdownload-plugin-multimodal-inference-contract-1.0.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增多模态推理契约"
           ],
@@ -1125,11 +1053,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/novel",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "sparkles",
         "colorToken": "teal",
         "recommended": true,
@@ -1140,23 +1068,23 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/translation-nightly/pixivdownload-plugin-translation-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 256143,
-          "sha256": "2fe7d524f5812461f3713e264946725826e3dd02bedc24644ee1628cc0fb74fe",
+          "version": "1.1.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/translation-nightly/pixivdownload-plugin-translation-1.1.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 256568,
+          "sha256": "cf5fc8f9ee394e02615594e6de59e89453c6e1da00915f09f64a2b3edcb696ef",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "h+KIW4jCS42jVJNOtiJOOM37x9uUr953s9Bfysm1Itu9riwFGNgtUxS08R+CgBBvh2sGJr67w2nZYBWSUPHRDA=="
+            "value": "7rOBAOY382uJ9LR+zcl1e+wQmB8QSH+p7b/KkJtM1wkx2bGfy+lC1Jcvbx0CwCXBkPZcxtYHj4Qdy+JeS5c7BA=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/translation-nightly/pixivdownload-plugin-translation-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/translation-nightly/pixivdownload-plugin-translation-1.1.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [
-            "novel-translation-contract@>=1.0.0"
+            "novel-translation-contract@>=1.1.0"
           ],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "翻译功能独立为插件，新增有道与 LibreTranslate 引擎"
           ],
@@ -1192,11 +1120,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/novel",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "sparkles",
         "colorToken": "teal",
         "recommended": true,
@@ -1207,21 +1135,21 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-translation-contract-nightly/pixivdownload-plugin-novel-translation-contract-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 28354,
-          "sha256": "fbdfcd5b86ac0607d3269a506801968ac3e33cb3f78934ba94e74aae2e956b43",
+          "version": "1.1.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-translation-contract-nightly/pixivdownload-plugin-novel-translation-contract-1.1.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 28846,
+          "sha256": "34f57eb525814118d4d0ddc3c3b4655083a2e93269aeb6e6f2282cb4b6aecdfb",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "r2uCJIoGpxCH4mXM/X+MMz5Fjye293AISHsJXQq+x4EiHzyqXhMxhs2xWv4+TqC5g6deQMKU7gD4L894HnHxAw=="
+            "value": "GYmRPCSR+IlrGJ24jE9G/K0q50oZgnCOe2A4rXQe6Eex6RDok8sygsL0qctuhsAZ6pj52GuAjTh4i6nJ8OojAQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-translation-contract-nightly/pixivdownload-plugin-novel-translation-contract-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/novel-translation-contract-nightly/pixivdownload-plugin-novel-translation-contract-1.1.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增小说翻译契约"
           ],
@@ -1258,11 +1186,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/page-editor",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 31,
+        "downloadCount": 0,
+        "previousDownloadCount": 33,
         "totalDownloadCount": 33,
-        "latestVersion": "0.1.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "0.1.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "pen",
         "colorToken": "blue",
         "recommended": false,
@@ -1273,21 +1201,21 @@
       },
       "packages": [
         {
-          "version": "0.1.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/page-editor-nightly/pixivdownload-plugin-page-editor-0.1.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 714660,
-          "sha256": "5a814bb414b051ac2b06e9d91d0ccfda632e3b3e9fafbfd8300a8f9ae57c6afc",
+          "version": "0.1.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/page-editor-nightly/pixivdownload-plugin-page-editor-0.1.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 714661,
+          "sha256": "207a5e4456cf890bddfe3066b404c0086f8588ec7385dbc47c27562f8cd82099",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "cAtjCQX9/vnBY+ItQWn53CfDBYOWuFDe6vprh+r9kk7U5ZWSxN8FfGpjBylk/yI/G74a0OaHZVKDKhtBku76Ag=="
+            "value": "BSx2qFdft1REu4Vwy9zC++B2iQCRaqXqYP6Xp05wOhNSFjSW75GqTLq5c7mgML0FVtGG3QVzv95gHUD622xGDg=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/page-editor-nightly/pixivdownload-plugin-page-editor-0.1.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/page-editor-nightly/pixivdownload-plugin-page-editor-0.1.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增可视化页面编辑、插件组件与发布恢复"
           ],
@@ -1324,11 +1252,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/captcha",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "shield-halved",
         "colorToken": "green",
         "recommended": false,
@@ -1339,21 +1267,21 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/captcha-nightly/pixivdownload-plugin-captcha-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 7768980,
-          "sha256": "da5937e6c89a978c7cde2c63e0883c7d1fc9ac395e30e8f92b4e6a17228008b5",
+          "version": "1.0.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/captcha-nightly/pixivdownload-plugin-captcha-1.0.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 7768982,
+          "sha256": "0af01274ecb6a2e5d6ad5f11193e217f6d2c79469a602ec8737c688fb8aab1b7",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "4tXqwtw9iwoO0Dtcy+9LxkLuQOSAsK9+xX8ZTk96AD4/Qz0AJd7wWgkGD6P9/HlCwhUDtHU0IKxRUpolzZu6Cw=="
+            "value": "qgNIGRRVUZrFNA+IJbaWXDSut/+Vs1Fh8GMqQ09ZEJ3jOULMjqnh/pQwGAjx8B+rGCjDcY/D8X3PYK75YmpzDw=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/captcha-nightly/pixivdownload-plugin-captcha-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/captcha-nightly/pixivdownload-plugin-captcha-1.0.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "提供可绑定表单的在线与离线验证码"
           ],
@@ -1390,11 +1318,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/en/configuration?id=main-database-and-existing-data",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.0.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.0.0-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "database",
         "colorToken": "blue",
         "recommended": false,
@@ -1405,21 +1333,21 @@
       },
       "packages": [
         {
-          "version": "1.0.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-postgresql-nightly/pixivdownload-plugin-database-postgresql-1.0.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 1371392,
-          "sha256": "6739a0ac6e7d50116a788b719ea207cb1a4ef8c9662f3adb878dbddcf96ad486",
+          "version": "1.0.0-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-postgresql-nightly/pixivdownload-plugin-database-postgresql-1.0.0-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 1371394,
+          "sha256": "15409d850fe3f2a7f4bc5bb6c20501ccd9c8d4ad7a90e7390fea8a01f935f324",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "PiOxrR2W2x88MxS4v84eYtnATGyCUWl4LNPIsnPspBWK5p14LU3m2Y9vNHsMUXi7E7ecmBWCa1Sjs30BTMgSCA=="
+            "value": "7vtNmlkkN9faIfmRD2NDRfdjfBhCmYGV6UJ20MRzPho2On+moC3jhF0byRnbt46l8tT2z6CIt5IHv4SId/vbCQ=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-postgresql-nightly/pixivdownload-plugin-database-postgresql-1.0.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/database-postgresql-nightly/pixivdownload-plugin-database-postgresql-1.0.0-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "以外置数据库插件提供 PostgreSQL 连接"
           ],
@@ -1457,11 +1385,11 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/zh-cn/pixiv-batch-downloader-import",
         "license": "AGPL-3.0-only",
-        "downloadCount": 2,
-        "previousDownloadCount": 30,
+        "downloadCount": 0,
+        "previousDownloadCount": 32,
         "totalDownloadCount": 32,
-        "latestVersion": "1.1.0-nightly.20261205.222.1",
-        "updatedTime": "2026-12-05T01:25:31Z",
+        "latestVersion": "1.1.1-nightly.20261208.225.1",
+        "updatedTime": "2026-12-08T06:28:04Z",
         "iconToken": "download",
         "colorToken": "blue",
         "recommended": true,
@@ -1472,21 +1400,21 @@
       },
       "packages": [
         {
-          "version": "1.1.0-nightly.20261205.222.1",
-          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-batch-downloader-import-nightly/pixivdownload-plugin-pixiv-batch-downloader-import-1.1.0-nightly.20261205.222.1.jar",
-          "expectedSizeBytes": 136542,
-          "sha256": "5895fc748db7eabc3170c6542e221a1605d151d0681770b37610b9a72fe76150",
+          "version": "1.1.1-nightly.20261208.225.1",
+          "packageUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-batch-downloader-import-nightly/pixivdownload-plugin-pixiv-batch-downloader-import-1.1.1-nightly.20261208.225.1.jar",
+          "expectedSizeBytes": 136673,
+          "sha256": "50162f3eb9b36709b5ba4e6d43bab0e77ed52b9230f19d3db8835fb378b39f67",
           "signature": {
             "formatVersion": 1,
             "algorithm": "Ed25519",
             "keyId": "pixivdownloader-official-root-2026-07",
-            "value": "j/5PtIasL8i5mmzh2FmBOo/uGMpDusP+Jyf6PJaWBMWXnEVvGyLKUet1VYRa6rmDh06IL39O3k0hLr+airL4Dw=="
+            "value": "VVSyE2HnZqnCsyC9HOXGH29kuiq7m3dl3+KEcGGhAqoX4eSOSCMSFc06j4xcy9PhHEaJ3n3u7CvFf27GWZwHCA=="
           },
-          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-batch-downloader-import-nightly/pixivdownload-plugin-pixiv-batch-downloader-import-1.1.0-nightly.20261205.222.1.jar.sig",
-          "requiredSdk": "2.1.0-nightly.20261205.222.1",
-          "requiredCoreApi": "2.1.0-nightly.20261205.222.1",
+          "signatureUrl": "https://github.com/Sywyar/PixivDownloader-plugins/releases/download/pixiv-batch-downloader-import-nightly/pixivdownload-plugin-pixiv-batch-downloader-import-1.1.1-nightly.20261208.225.1.jar.sig",
+          "requiredSdk": "2.1.0-nightly.20261208.225.1",
+          "requiredCoreApi": "2.1.0-nightly.20261208.225.1",
           "dependencies": [],
-          "releasedTime": "2026-12-05T01:25:31Z",
+          "releasedTime": "2026-12-08T06:28:04Z",
           "changeNotes": [
             "新增 PixivBatchDownloader 导入支持，自动导入后续下载完成的插画、漫画、动图和小说，保留原文件"
           ],
@@ -1505,7 +1433,7 @@
                 },
                 "sourcePath": "pixivdownload-plugin-pixiv-batch-downloader-import/README.md",
                 "resources": {},
-                "sourceUrl": "https://github.com/Sywyar/PixivDownloader/blob/958333676a2005134a2dfd15e67f3f6b98741253/pixivdownload-plugin-pixiv-batch-downloader-import/README.md"
+                "sourceUrl": "https://github.com/Sywyar/PixivDownloader/blob/23682a4a3cc0942a2690acc2c94793ac10625114/pixivdownload-plugin-pixiv-batch-downloader-import/README.md"
               },
               "en": {
                 "format": "markdown",
@@ -1518,7 +1446,7 @@
                 },
                 "sourcePath": "pixivdownload-plugin-pixiv-batch-downloader-import/README_en.md",
                 "resources": {},
-                "sourceUrl": "https://github.com/Sywyar/PixivDownloader/blob/958333676a2005134a2dfd15e67f3f6b98741253/pixivdownload-plugin-pixiv-batch-downloader-import/README_en.md"
+                "sourceUrl": "https://github.com/Sywyar/PixivDownloader/blob/23682a4a3cc0942a2690acc2c94793ac10625114/pixivdownload-plugin-pixiv-batch-downloader-import/README_en.md"
               }
             }
           }
