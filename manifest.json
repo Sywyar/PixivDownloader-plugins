@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1",
-  "generatedTime": "2026-12-27T22:54:45Z",
+  "generatedTime": "2026-12-30T00:17:26Z",
   "entries": [
     {
       "pluginId": "download-workbench",
@@ -130,9 +130,9 @@
         ],
         "homepageUrl": "https://sywyar.github.io/PixivDownloader/#/en/configuration?id=main-database-and-existing-data",
         "license": "AGPL-3.0-only",
-        "downloadCount": 10,
+        "downloadCount": 11,
         "previousDownloadCount": 0,
-        "totalDownloadCount": 10,
+        "totalDownloadCount": 11,
         "latestVersion": "1.0.0",
         "updatedTime": "2026-11-28T08:17:00Z",
         "iconToken": "database",
@@ -306,8 +306,8 @@
         "homepageUrl": "https://github.com/Sywyar/PixivDownloader",
         "license": "AGPL-3.0-only",
         "downloadCount": 5,
-        "previousDownloadCount": 169,
-        "totalDownloadCount": 174,
+        "previousDownloadCount": 200,
+        "totalDownloadCount": 205,
         "latestVersion": "1.1.1",
         "updatedTime": "2026-12-04T08:34:59Z",
         "iconToken": "palette",
